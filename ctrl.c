@@ -454,7 +454,8 @@ ctrl_send_command(const char *cmd, const char *arg)
 	struct sockaddr_un saun;
 	int s, len, index, ret;
 	char data[CTRL_LINEBUF_SIZE], tmp[CTRL_LINEBUF_SIZE];
-	char result[CTRL_RESULT_SIZE], c, *escaped;
+	char result[CTRL_RESULT_SIZE], *escaped;
+	int c;
 
 	escaped = NULL;
 
